@@ -4,5 +4,5 @@ test_cases:
     PACIFICA_ECT: 31
   response: 7E80462011D5F
 - expected_values:
-    PACIFICA_ECT: 86
-  response: 7E80462011D96
+    PACIFICA_ECT: 101
+  response: 7E80462011DA5
