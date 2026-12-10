@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22011D
 test_cases:
 - expected_values:
-    PACIFICA_ECT: 31
-  response: 7E80462011D5F
+    PACIFICA_ECT: 27
+  response: 7E80462011D5B
 - expected_values:
     PACIFICA_ECT: 101
   response: 7E80462011DA5
