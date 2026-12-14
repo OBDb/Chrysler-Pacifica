@@ -7,5 +7,5 @@ test_cases:
     PACIFICA_ODO_V2: 76947.456
   response: 7E80562043B24B1
 - expected_values:
-    PACIFICA_ODO_V2: 78798.848
-  response: 7E80562043B2593
+    PACIFICA_ODO_V2: 95010.816
+  response: 7E80562043B2D4E
