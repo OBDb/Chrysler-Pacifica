@@ -38,12 +38,6 @@ test_cases:
     4C02183DCA0F1514901
 - expected_values:
     PACIFICA_TP_FL_740: 32.238
-    PACIFICA_TT_FL_740: 24
-  response: |-
-    4C0100862A0F1514A46
-    4C021C3DCA0F1514A46
-- expected_values:
-    PACIFICA_TP_FL_740: 32.238
     PACIFICA_TT_FL_740: 25
   response: |-
     4C0100862A0F1514BF8
@@ -72,6 +66,12 @@ test_cases:
   response: |-
     4C0100862A0F1604E6E
     4C0210BDDA0F1604E6E
+- expected_values:
+    PACIFICA_TP_FL_740: 38.606
+    PACIFICA_TT_FL_740: 25
+  response: |-
+    4C0100862A0F1614B01
+    4C021E3DCA0F1614B01
 - expected_values:
     PACIFICA_TP_FL_740: 40.596
     PACIFICA_TT_FL_740: 61
