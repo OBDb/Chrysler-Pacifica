@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.220258
+test_cases:
+- expected_values:
+    PACIFICA_FUEL_MASS_CYL_4: 10.65625
+  response: 7E80562025802AA
+- expected_values:
+    PACIFICA_FUEL_MASS_CYL_4: 11.65625
+  response: 7E80562025802EA
+- expected_values:
+    PACIFICA_FUEL_MASS_CYL_4: 12.9375
+  response: 7E805620258033C
+- expected_values:
+    PACIFICA_FUEL_MASS_CYL_4: 13.14062
+  response: '7E8056202580349'
+- expected_values:
+    PACIFICA_FUEL_MASS_CYL_4: 13.48438
+  response: 7E805620258035F
+- expected_values:
+    PACIFICA_FUEL_MASS_CYL_4: 17.95312
+  response: 7E805620258047D

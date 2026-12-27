@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.220329
+test_cases:
+- expected_values:
+    PACIFICA_AC_HIGH_SIDE_P: 1190
+  response: '7E80462032955'
+- expected_values:
+    PACIFICA_AC_HIGH_SIDE_P: 1232
+  response: '7E80462032958'
+- expected_values:
+    PACIFICA_AC_HIGH_SIDE_P: 1470
+  response: '7E80462032969'
+- expected_values:
+    PACIFICA_AC_HIGH_SIDE_P: 1484
+  response: 7E8046203296A
+- expected_values:
+    PACIFICA_AC_HIGH_SIDE_P: 1582
+  response: '7E80462032971'
+- expected_values:
+    PACIFICA_AC_HIGH_SIDE_P: 1652
+  response: '7E80462032976'

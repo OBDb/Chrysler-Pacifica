@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221737
+test_cases:
+- expected_values:
+    PACIFICA_FL_WHL_SPD: 0
+  response: '7E8056217370000'
+- expected_values:
+    PACIFICA_FL_WHL_SPD: 5.03733
+  response: '7E8056217370128'
+- expected_values:
+    PACIFICA_FL_WHL_SPD: 6.12648
+  response: '7E8056217370168'
+- expected_values:
+    PACIFICA_FL_WHL_SPD: 15.04391
+  response: '7E8056217370374'

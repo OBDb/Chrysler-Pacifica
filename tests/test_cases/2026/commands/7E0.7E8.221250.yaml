@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.221250
+test_cases:
+- expected_values:
+    PACIFICA_CHG_AIR_T: 127.6
+  response: '7E80462125075'
+- expected_values:
+    PACIFICA_CHG_AIR_T: 131.2
+  response: '7E80462125077'
+- expected_values:
+    PACIFICA_CHG_AIR_T: 136.6
+  response: 7E8046212507A
+- expected_values:
+    PACIFICA_CHG_AIR_T: 138.4
+  response: 7E8046212507B
+- expected_values:
+    PACIFICA_CHG_AIR_T: 145.6
+  response: 7E8046212507F
