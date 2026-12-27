@@ -6,3 +6,9 @@ test_cases:
 - expected_values:
     PACIFICA_DPF_REGENS_18E7: 2150
   response: 7E8056218E70866
+- expected_values:
+    PACIFICA_DPF_REGENS_18E7: 2152
+  response: 7E8056218E70868
+- expected_values:
+    PACIFICA_DPF_REGENS_18E7: 2153
+  response: 7E8056218E70869

@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22012B
 test_cases:
 - expected_values:
-    PACIFICA_CAT_MODEL_T: 437
-  response: 7E80562012B01B5
+    PACIFICA_CAT_MODEL_T: 420
+  response: 7E80562012B01A4
 - expected_values:
     PACIFICA_CAT_MODEL_T: 510
   response: 7E80562012B01FE
@@ -10,11 +10,5 @@ test_cases:
     PACIFICA_CAT_MODEL_T: 512
   response: 7E80562012B0200
 - expected_values:
-    PACIFICA_CAT_MODEL_T: 524
-  response: 7E80562012B020C
-- expected_values:
-    PACIFICA_CAT_MODEL_T: 549
-  response: 7E80562012B0225
-- expected_values:
-    PACIFICA_CAT_MODEL_T: 566
-  response: 7E80562012B0236
+    PACIFICA_CAT_MODEL_T: 796
+  response: 7E80562012B031C

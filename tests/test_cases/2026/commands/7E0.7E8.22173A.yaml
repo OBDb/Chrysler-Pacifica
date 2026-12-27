@@ -10,8 +10,20 @@ test_cases:
     PACIFICA_RR_WHL_SPD: 3.4036
   response: 7E80562173A00C8
 - expected_values:
+    PACIFICA_RR_WHL_SPD: 3.81203
+  response: 7E80562173A00E0
+- expected_values:
+    PACIFICA_RR_WHL_SPD: 5.03733
+  response: 7E80562173A0128
+- expected_values:
     PACIFICA_RR_WHL_SPD: 6.60298
   response: 7E80562173A0184
 - expected_values:
     PACIFICA_RR_WHL_SPD: 17.35836
   response: 7E80562173A03FC
+- expected_values:
+    PACIFICA_RR_WHL_SPD: 27.77338
+  response: 7E80562173A0660
+- expected_values:
+    PACIFICA_RR_WHL_SPD: 71.27138
+  response: 7E80562173A105C

@@ -1,20 +1,14 @@
 command_id: 7E0.7E8.2202B2
 test_cases:
 - expected_values:
-    PACIFICA_REQUIRED_FUEL_CHG_1: 10.45312
-  response: 7E8056202B2029D
+    PACIFICA_REQUIRED_FUEL_CHG_1: 9.71875
+  response: 7E8056202B2026E
 - expected_values:
     PACIFICA_REQUIRED_FUEL_CHG_1: 11.39062
   response: 7E8056202B202D9
 - expected_values:
-    PACIFICA_REQUIRED_FUEL_CHG_1: 12.79688
-  response: 7E8056202B20333
-- expected_values:
-    PACIFICA_REQUIRED_FUEL_CHG_1: 13.14062
-  response: 7E8056202B20349
-- expected_values:
-    PACIFICA_REQUIRED_FUEL_CHG_1: 13.35938
-  response: 7E8056202B20357
-- expected_values:
     PACIFICA_REQUIRED_FUEL_CHG_1: 16.375
   response: 7E8056202B20418
+- expected_values:
+    PACIFICA_REQUIRED_FUEL_CHG_1: 21.71875
+  response: 7E8056202B2056E
