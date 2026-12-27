@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     PACIFICA_FLI_INPUT: 63.92157
   response: 7E804620227A3
+- expected_values:
+    PACIFICA_FLI_INPUT: 64.31373
+  response: 7E804620227A4

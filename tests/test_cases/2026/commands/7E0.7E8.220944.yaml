@@ -4,17 +4,11 @@ test_cases:
     PACIFICA_BRAKE_BOOSTER_P: 58.1
   response: 7E80562094416B2
 - expected_values:
-    PACIFICA_BRAKE_BOOSTER_P: 59.75
-  response: '7E8056209441757'
-- expected_values:
     PACIFICA_BRAKE_BOOSTER_P: 61.4
   response: 7E80562094417FC
-- expected_values:
-    PACIFICA_BRAKE_BOOSTER_P: 61.95
-  response: '7E8056209441833'
 - expected_values:
     PACIFICA_BRAKE_BOOSTER_P: 64.15
   response: 7E805620944190F
 - expected_values:
-    PACIFICA_BRAKE_BOOSTER_P: 64.7
-  response: '7E8056209441946'
+    PACIFICA_BRAKE_BOOSTER_P: 80.65
+  response: 7E8056209441F81

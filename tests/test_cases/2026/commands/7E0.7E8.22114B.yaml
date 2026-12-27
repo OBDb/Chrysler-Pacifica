@@ -4,5 +4,11 @@ test_cases:
     PACIFICA_ACCEL_PEDAL_POS: 7.45098
   response: 7E80462114B13
 - expected_values:
+    PACIFICA_ACCEL_PEDAL_POS: 7.84314
+  response: 7E80462114B14
+- expected_values:
+    PACIFICA_ACCEL_PEDAL_POS: 20
+  response: 7E80462114B33
+- expected_values:
     PACIFICA_ACCEL_PEDAL_POS: 21.17647
   response: 7E80462114B36

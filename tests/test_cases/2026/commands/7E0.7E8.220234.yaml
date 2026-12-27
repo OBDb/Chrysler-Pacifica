@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.220234
 test_cases:
 - expected_values:
-    PACIFICA_INJ_WIDTH_CYL_1: 2.448
-  response: '7E80762023400000990'
+    PACIFICA_INJ_WIDTH_CYL_1: 2.216
+  response: 7E807620234000008A8
 - expected_values:
     PACIFICA_INJ_WIDTH_CYL_1: 2.552
   response: 7E807620234000009F8
@@ -10,11 +10,5 @@ test_cases:
     PACIFICA_INJ_WIDTH_CYL_1: 2.824
   response: 7E80762023400000B08
 - expected_values:
-    PACIFICA_INJ_WIDTH_CYL_1: 2.96
-  response: 7E80762023400000B90
-- expected_values:
-    PACIFICA_INJ_WIDTH_CYL_1: 3.288
-  response: 7E80762023400000CD8
-- expected_values:
-    PACIFICA_INJ_WIDTH_CYL_1: 4.2
-  response: '7E80762023400001068'
+    PACIFICA_INJ_WIDTH_CYL_1: 5.952
+  response: '7E80762023400001740'

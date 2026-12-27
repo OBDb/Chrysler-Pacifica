@@ -4,17 +4,8 @@ test_cases:
     PACIFICA_KNOCK_SENS_1: 0.41016
   response: 7E8056201A91500
 - expected_values:
-    PACIFICA_KNOCK_SENS_1: 0.45411
-  response: 7E8056201A91740
+    PACIFICA_KNOCK_SENS_1: 0.50294
+  response: 7E8056201A919C0
 - expected_values:
-    PACIFICA_KNOCK_SENS_1: 0.48829
-  response: 7E8056201A91900
-- expected_values:
-    PACIFICA_KNOCK_SENS_1: 0.49317
-  response: 7E8056201A91940
-- expected_values:
-    PACIFICA_KNOCK_SENS_1: 0.55177
-  response: 7E8056201A91C40
-- expected_values:
-    PACIFICA_KNOCK_SENS_1: 0.62501
-  response: 7E8056201A92000
+    PACIFICA_KNOCK_SENS_1: 0.64454
+  response: 7E8056201A92100

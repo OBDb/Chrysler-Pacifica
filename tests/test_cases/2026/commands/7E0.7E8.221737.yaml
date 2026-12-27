@@ -7,8 +7,20 @@ test_cases:
     PACIFICA_FL_WHL_SPD: 5.03733
   response: '7E8056217370128'
 - expected_values:
+    PACIFICA_FL_WHL_SPD: 5.37769
+  response: 7E805621737013C
+- expected_values:
     PACIFICA_FL_WHL_SPD: 6.12648
   response: '7E8056217370168'
 - expected_values:
+    PACIFICA_FL_WHL_SPD: 7.96442
+  response: 7E80562173701D4
+- expected_values:
     PACIFICA_FL_WHL_SPD: 15.04391
   response: '7E8056217370374'
+- expected_values:
+    PACIFICA_FL_WHL_SPD: 27.50109
+  response: '7E8056217370650'
+- expected_values:
+    PACIFICA_FL_WHL_SPD: 71.20331
+  response: '7E8056217371058'

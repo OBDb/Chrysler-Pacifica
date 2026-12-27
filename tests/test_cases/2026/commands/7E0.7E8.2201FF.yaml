@@ -4,14 +4,5 @@ test_cases:
     PACIFICA_IAT_01FF: 60
   response: 7E8056201FF007C
 - expected_values:
-    PACIFICA_IAT_01FF: 62
-  response: 7E8056201FF007E
-- expected_values:
-    PACIFICA_IAT_01FF: 63
-  response: 7E8056201FF007F
-- expected_values:
-    PACIFICA_IAT_01FF: 64
-  response: 7E8056201FF0080
-- expected_values:
-    PACIFICA_IAT_01FF: 70
-  response: 7E8056201FF0086
+    PACIFICA_IAT_01FF: 75
+  response: 7E8056201FF008B

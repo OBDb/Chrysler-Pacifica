@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     PACIFICA_ODO_V2: 19111.936
   response: 7E80562043B091D
+- expected_values:
+    PACIFICA_ODO_V2: 19120.128
+  response: 7E80562043B091E

@@ -4,5 +4,11 @@ test_cases:
     PACIFICA_ATF_T: 163.4
   response: 7E9046204FE71
 - expected_values:
+    PACIFICA_ATF_T: 165.2
+  response: 7E9046204FE72
+- expected_values:
+    PACIFICA_ATF_T: 167
+  response: 7E9046204FE73
+- expected_values:
     PACIFICA_ATF_T: 168.8
   response: 7E9046204FE74

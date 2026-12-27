@@ -1,5 +1,8 @@
 command_id: 7E0.7E8.220109
 test_cases:
 - expected_values:
+    PACIFICA_BAROMETRIC_P: 99
+  response: 7E80562010901EF
+- expected_values:
     PACIFICA_BAROMETRIC_P: 99.2
   response: 7E80562010901F0

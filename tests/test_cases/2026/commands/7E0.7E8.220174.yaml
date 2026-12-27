@@ -1,17 +1,11 @@
 command_id: 7E0.7E8.220174
 test_cases:
 - expected_values:
-    PACIFICA_MAP: 47.6
-  response: 7E80562017400EE
+    PACIFICA_MAP: 39.2
+  response: 7E80562017400C4
 - expected_values:
     PACIFICA_MAP: 49.6
   response: 7E80562017400F8
 - expected_values:
     PACIFICA_MAP: 52.8
   response: '7E8056201740108'
-- expected_values:
-    PACIFICA_MAP: 66.8
-  response: 7E805620174014E
-- expected_values:
-    PACIFICA_MAP: 70.2
-  response: 7E805620174015F

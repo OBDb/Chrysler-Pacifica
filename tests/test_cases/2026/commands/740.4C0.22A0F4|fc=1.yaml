@@ -1,11 +1,35 @@
 command_id: 740.4C0.22A0F4|fc=1
 test_cases:
 - expected_values:
+    PACIFICA_TP_RL_740: 0
+    PACIFICA_TT_RL_740: 0
+  response: |-
+    4C0100862A0F4003200
+    4C02100DCA0F4003200
+- expected_values:
+    PACIFICA_TP_RL_740: 41.79
+    PACIFICA_TT_RL_740: 35
+  response: |-
+    4C0100862A0F4695501
+    4C02183DCA0F4695501
+- expected_values:
+    PACIFICA_TP_RL_740: 41.79
+    PACIFICA_TT_RL_740: 35
+  response: |-
+    4C0100862A0F4695510
+    4C0210ADCA0F4695510
+- expected_values:
     PACIFICA_TP_RL_740: 41.79
     PACIFICA_TT_RL_740: 36
   response: |-
     4C0100862A0F469560A
     4C02103DCA0F469560A
+- expected_values:
+    PACIFICA_TP_RL_740: 41.79
+    PACIFICA_TT_RL_740: 36
+  response: |-
+    4C0100862A0F4695618
+    4C02103DCA0F4695618
 - expected_values:
     PACIFICA_TP_RL_740: 42.188
     PACIFICA_TT_RL_740: 39
