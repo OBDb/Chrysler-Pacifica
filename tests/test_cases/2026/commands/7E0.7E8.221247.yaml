@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.221247
+test_cases:
+- expected_values:
+    PACIFICA_THROTTLE_INLET_P: 99.20625
+  response: 7E8056212473E01
+- expected_values:
+    PACIFICA_THROTTLE_INLET_P: 99.28125
+  response: 7E8056212473E0D
+- expected_values:
+    PACIFICA_THROTTLE_INLET_P: 99.29375
+  response: 7E8056212473E0F
+- expected_values:
+    PACIFICA_THROTTLE_INLET_P: 99.30625
+  response: 7E8056212473E11
+- expected_values:
+    PACIFICA_THROTTLE_INLET_P: 99.31875
+  response: 7E8056212473E13

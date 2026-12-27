@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22069F
+test_cases:
+- expected_values:
+    PACIFICA_VARIABLE_VLV_TIM_OIL_T: 95
+  response: 7E80462069F9F
+- expected_values:
+    PACIFICA_VARIABLE_VLV_TIM_OIL_T: 96
+  response: 7E80462069FA0
+- expected_values:
+    PACIFICA_VARIABLE_VLV_TIM_OIL_T: 101
+  response: 7E80462069FA5

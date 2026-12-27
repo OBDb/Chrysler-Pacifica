@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.2214B1
+test_cases:
+- expected_values:
+    PACIFICA_THROTTLE_INLET_AIR_T: 53
+  response: 7E8056214B10075
+- expected_values:
+    PACIFICA_THROTTLE_INLET_AIR_T: 55
+  response: 7E8056214B10077
+- expected_values:
+    PACIFICA_THROTTLE_INLET_AIR_T: 58
+  response: 7E8056214B1007A
+- expected_values:
+    PACIFICA_THROTTLE_INLET_AIR_T: 59
+  response: 7E8056214B1007B
+- expected_values:
+    PACIFICA_THROTTLE_INLET_AIR_T: 63
+  response: 7E8056214B1007F

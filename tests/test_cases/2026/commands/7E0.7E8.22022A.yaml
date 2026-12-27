@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22022A
+test_cases:
+- expected_values:
+    PACIFICA_EOP: 29.5877
+  response: 7E80462022A33
+- expected_values:
+    PACIFICA_EOP: 30.16785
+  response: 7E80462022A34
+- expected_values:
+    PACIFICA_EOP: 30.748
+  response: 7E80462022A35
+- expected_values:
+    PACIFICA_EOP: 31.32815
+  response: 7E80462022A36

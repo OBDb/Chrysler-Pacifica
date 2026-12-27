@@ -1,0 +1,14 @@
+command_id: 740.4C0.22A0F3|fc=1
+test_cases:
+- expected_values:
+    PACIFICA_TP_RR_740: 40.994
+    PACIFICA_TT_RR_740: 36
+  response: |-
+    4C0100862A0F3675608
+    4C02103DCA0F3675608
+- expected_values:
+    PACIFICA_TP_RR_740: 41.392
+    PACIFICA_TT_RR_740: 38
+  response: |-
+    4C0100862A0F3685801
+    4C02183DCA0F3685801
